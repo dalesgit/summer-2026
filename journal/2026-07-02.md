@@ -8,15 +8,15 @@ Three things I'm grateful for today:
 2. 
 3. 
 ### Meditation
-- [ ] I've completed a 5-minute meditation
+- [x] I've completed a 5-minute meditation
 ### Yesterday's Review
 - How I did yesterday:
   
 - Who I was yesterday:
   
 - Were my actions yesterday in line with my goals?
-  - [ ] Yes
-  - [ ] No
+  - [x] Yes
+  - [x] No
   - If no, what can I improve?
 ## Today's Intentions
 ### Who I'm Going to Be Today
