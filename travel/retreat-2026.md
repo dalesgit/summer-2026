@@ -17,17 +17,17 @@ _organized: true
   - [ ]  St. Alfred’s
 - pants 
   - [ ] dress 
-  - [ ] levis  ??
   - [ ] Gerry pants 
 
 ## Sleep/lounge
 
-* [ ] exercise pant 2
+* [ ] exercise pant 
 * [ ] shorts
-* [ ] long-sleeve pullover 2
+* [ ] long-sleeve pullover 
+* [ ] knee pillow
 
 ## accessories
-- [ ] belts
+- [ ] belt
 - [ ] handkerchiefs
 - [ ] underwear 
 - [ ] socks 
@@ -35,20 +35,15 @@ _organized: true
 ## shoes 
 
 - [ ] crocs
-- [ ] slipon shoes 
+- [ ] water slippers
 
 ## Layering 
 
 - sweater (green ) 
-- [ ] soft gloves 
-- [ ] vest 
-- [ ] beanie hat 
-- [ ] scarf
 - [ ] Julian shirt
-- jacket
+- [ ] wind breaker
 
 ## Extra 
-- [ ] exercise bag with headphones 
 - [ ] Strength chord
 - [ ] car tools kit
 - [ ] air pressure tool
@@ -59,14 +54,13 @@ _organized: true
 ## bathroom
  
 - [ ] Black bag
-- [ ] nightlight 
+- [ ] nightlight 2
 - [ ] toothbrush + **charger**
 - [ ] water-pic + **charger**
 - [ ] scrunchy cloth 
 - [ ] second Bathroom bag  
 - [ ] wipes
 - [ ] shampoo
-- [ ] **love kit**
 
 - [ ] Meds
 - [ ] Tylenol 
@@ -78,9 +72,6 @@ _organized: true
 
 - [ ] 2 glasses 
 - [ ] weekly meds
-- [ ] bluetooth earpods
-- [ ] j5create adapter
-- micro card
 - [ ] belly pack
 - tech
 - [ ] **chargers**: 
@@ -93,31 +84,12 @@ _organized: true
 - [ ] charger
 
 - devices
-  -  bookx
-  - [ ] lenovo notebook
   - [ ] nxtpaper Ltablet
+  - [ ] hp 
 
 ## Carry on
-- [ ] charger
-- [ ] headphones
-- [ ] neck pillow
 - [ ] pencil / paper
 - [ ] journal
-
 - [ ] phone stand
-
-## Kitchen
-
-* [ ] plastic bags
-* [ ] measuring cups
-* [ ] sharpener
-* [ ] corkscrew
-* [ ] trailmix
-* chocolates
-- coffee?
-* Styrofoam cooler
-* [ ] take-home containers
-
-
 
 
