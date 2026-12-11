@@ -21,4 +21,5 @@ command.update { name = "Navigate: Page Picker", key = "", mac = "" }
 config.set("github.name", "Dale Hathaway")
 config.set("github.email", "dhath12@gmail.com")
 config.set("github.token", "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")
+config.set("sync.documents", true)
 ```
