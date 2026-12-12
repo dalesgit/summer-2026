@@ -5,195 +5,195 @@
 E
 
 - [x] The Name of the Rose, Umberto Eco 
-- [ ] The Worm Ouroboros, E. R. Eddison 
-- [ ] Bright Air, Brilliant Fire, Gerald M. Edelman 
-- [ ] The Book of Ebenezer Le Page, G. B. Edwards 
-- [ ] A Visit from the Goon Squad, Jennifer Egan 
-- [ ] Travels with Lizbeth, Lars Eighner 
+-  The Worm Ouroboros, E. R. Eddison 
+-  Bright Air, Brilliant Fire, Gerald M. Edelman 
+-  The Book of Ebenezer Le Page, G. B. Edwards 
+-  A Visit from the Goon Squad, Jennifer Egan 
+-  Travels with Lizbeth, Lars Eighner 
 - [x] The Immense Journey, Loren Eiseley 
-- [ ] Middlemarch, George Eliot 
+-  Middlemarch, George Eliot 
 - [x] Four Quartets, T. S. Eliot 
-- [ ] Founding Brothers, Joseph J. Ellis 
+-  Founding Brothers, Joseph J. Ellis 
 - [x] Invisible Man, Ralph Ellison 
-- [ ] Essays and Lectures, Ralph Waldo Emerson 
-- [ ] Crazy Salad, Nora Ephron 
+-  Essays and Lectures, Ralph Waldo Emerson 
+-  Crazy Salad, Nora Ephron 
 - [x] The Epic of Gilgamesh 
 - [x] Praise of Folly, Desiderius Erasmus 
-- [ ] The Virgin Suicides, Jeffrey 
-- [ ] Eugenides Euripides: 
-	- [ ] Alcestis 
-	- [ ] The Bacchae 
-	- [ ] Medea 
-	- [ ] The Trojan Women 
-- [ ] A Fan’s Notes, Frederick Exley 
+-  The Virgin Suicides, Jeffrey 
+-  Eugenides Euripides: 
+	-  Alcestis 
+	-  The Bacchae 
+	-  Medea 
+	-  The Trojan Women 
+-  A Fan’s Notes, Frederick Exley 
 
 F 
 
-- [ ] The Spirit Catches You and You Fall Down, Anne Fadiman 
-- [ ] The Chemical History of a Candle, Michael Faraday 
-- [ ] William Faulkner: 
-	- [ ] Absalom, Absalom! 
-	- [ ] As I Lay Dying 
-	- [ ] Light in August 
-	- [ ] The Sound and the Fury 
-- [ ] A Time of Gifts, Patrick Leigh Fermor 
-- [ ] The Neapolitan Novels, Elena Ferrante 
-	- [ ] My Brilliant Friend
-	- [ ] The Story of a New Name 
-	- [ ] The Story of the Lost Child 
-	- [ ] Those Who Leave and Those Who Stay 
-- [ ] Coming of Age in the Milky Way, Timothy Ferris 
-- [ ] QED, Richard P. Feynman 
+-  The Spirit Catches You and You Fall Down, Anne Fadiman 
+-  The Chemical History of a Candle, Michael Faraday 
+-  William Faulkner: 
+	-  Absalom, Absalom! 
+	-  As I Lay Dying 
+	-  Light in August 
+	-  The Sound and the Fury 
+-  A Time of Gifts, Patrick Leigh Fermor 
+-  The Neapolitan Novels, Elena Ferrante 
+	-  My Brilliant Friend
+	-  The Story of a New Name 
+	-  The Story of the Lost Child 
+	-  Those Who Leave and Those Who Stay 
+-  Coming of Age in the Milky Way, Timothy Ferris 
+-  QED, Richard P. Feynman 
 - [x] The History of Tom Jones, A Foundling, Henry Fielding 
-- [ ] Time and Again, Jack Finney 
-- [ ] The Art of Eating, M. F. K. Fisher 
-- [ ] F. Scott Fitzgerald: 
+-  Time and Again, Jack Finney 
+-  The Art of Eating, M. F. K. Fisher 
+-  F. Scott Fitzgerald: 
 	- [x] The Great Gatsby 
-	- [ ] Tender Is the Night 
-- [ ] Offshore, Penelope Fitzgerald 
-- [ ] Harriet the Spy, Louise Fitzhugh 
-- [ ] Gustave Flaubert: 
-	- [ ] Madame Bovary 
-	- [ ] Sentimental Education 
+	-  Tender Is the Night 
+-  Offshore, Penelope Fitzgerald 
+-  Harriet the Spy, Louise Fitzhugh 
+-  Gustave Flaubert: 
+	-  Madame Bovary 
+	-  Sentimental Education 
 - [x] From Russia with Love, Ian Fleming 
-- [ ] Brazilian Adventure, Peter Fleming 
-- [ ] Gone Girl, Gillian Flynn 
-- [ ] The Civil War, Shelby Foote 
-- [ ] Johnny Tremain, Esther Forbes 
+-  Brazilian Adventure, Peter Fleming 
+-  Gone Girl, Gillian Flynn 
+-  The Civil War, Shelby Foote 
+-  Johnny Tremain, Esther Forbes 
 - [x] The Good Soldier, Ford Madox Ford 
-- [ ] Independence Day, Richard Ford 
-- [ ] Flour Water Salt Yeast, Ken Forkish 
-- [ ] A Passage to India, E. M. Forster 
-- [ ] The Day of the Jackal, Frederick Forsyth 
-- [ ] A Dictionary of Modern English Usage, H. W. Fowler 
+-  Independence Day, Richard Ford 
+-  Flour Water Salt Yeast, Ken Forkish 
+-  A Passage to India, E. M. Forster 
+-  The Day of the Jackal, Frederick Forsyth 
+-  A Dictionary of Modern English Usage, H. W. Fowler 
 - [x] The French Lieutenant’s Woman, John Fowles 
 - [x] The Diary of a Young Girl, Anne Frank 
-- [ ] My Brilliant Career, Miles Franklin 
-- [ ] Flashman, George MacDonald Fraser 
-- [ ] My Father’s Fortune, Michael Frayn 
+-  My Brilliant Career, Miles Franklin 
+-  Flashman, George MacDonald Fraser 
+-  My Father’s Fortune, Michael Frayn 
 - [x] The Interpretation of Dreams, Sigmund Freud 
-- [ ] The Feminine Mystique, Betty Friedan
+-  The Feminine Mystique, Betty Friedan
 - [x] The Poetry of Robert Frost, Robert Frost 
-- [ ] Critical Path, R. Buckminster Fuller 
+-  Critical Path, R. Buckminster Fuller 
 
 G 
 
-- [ ] The Recognitions, William Gaddis 
-- [ ] A Lesson Before Dying, Ernest J. Gaines 
-- [ ] The Great Crash, 1929, John Kenneth Galbraith 
+-  The Recognitions, William Gaddis 
+-  A Lesson Before Dying, Ernest J. Gaines 
+-  The Great Crash, 1929, John Kenneth Galbraith 
 - [x] One Hundred Years of Solitude, Gabriel García Márquez 
-- [ ] The Spare Room, Helen Garner 
-- [ ] Cranford, Elizabeth Gaskell 
-- [ ] The Glass Palace, Amitav Ghosh 
+-  The Spare Room, Helen Garner 
+-  Cranford, Elizabeth Gaskell 
+-  The Glass Palace, Amitav Ghosh 
 - [x] The History of the Decline and Fall of the Roman Empire, Edward Gibbon 
-- [ ] Cold Comfort Farm, Stella Gibbons 
-- [ ] A Mass for the Dead, William Gibson 
-- [ ] Pattern Recognition, William Gibson 
+-  Cold Comfort Farm, Stella Gibbons 
+-  A Mass for the Dead, William Gibson 
+-  Pattern Recognition, William Gibson 
 - [x] Howl and Other Poems, Allen Ginsberg 
-- [ ] The Little Virtues, Natalia Ginzburg 
-- [ ] Passing the Time in Ballymenone, Henry Glassie Johann 
-- [ ] Wolfgang Von Goethe: 
+-  The Little Virtues, Natalia Ginzburg 
+-  Passing the Time in Ballymenone, Henry Glassie Johann 
+-  Wolfgang Von Goethe: 
 	- [x] Faust 
-	- [ ] Italian Journey 
+	-  Italian Journey 
 	- [x] The Sorrows of Young Werther 
 - [x] Dead Souls, Nikolai Gogol 
 - [x] Lord of the Flies, William Golding 
-- [ ] Darwin’s Dreampond, Tijs Goldschmidt 
-- [ ] Oblomov, Ivan Goncharov 
-- [ ] The Goncourt Journal, Edmond de Goncourt 
-- [ ] There Is a World Elsewhere, F. González-Crussi 
-- [ ] The Panda’s Thumb, Stephen Jay Gould 
-- [ ] Personal History, Katharine Graham 
+-  Darwin’s Dreampond, Tijs Goldschmidt 
+-  Oblomov, Ivan Goncharov 
+-  The Goncourt Journal, Edmond de Goncourt 
+-  There Is a World Elsewhere, F. González-Crussi 
+-  The Panda’s Thumb, Stephen Jay Gould 
+-  Personal History, Katharine Graham 
 - [x] The Wind in the Willows, Kenneth Grahame 
-- [ ] Personal Memoirs of U. S. Grant, Ulysses S. Grant 
-- [ ] The Tin Drum, Günter Grass
-- [ ] Good-Bye to All That, Robert Graves 
-- [ ] Autobiography of a Face, Lucy Grealy 
-- [ ] The Dead of the House, Hannah Green 
-- [ ] Graham Greene: 
-	- [ ] The End of the Affair 
+-  Personal Memoirs of U. S. Grant, Ulysses S. Grant 
+-  The Tin Drum, Günter Grass
+-  Good-Bye to All That, Robert Graves 
+-  Autobiography of a Face, Lucy Grealy 
+-  The Dead of the House, Hannah Green 
+-  Graham Greene: 
+	-  The End of the Affair 
 	- [x] The Power and the Glory 
-	- [ ] The Third Man 
+	-  The Third Man 
 - [x] Grimms’ Tales for Young and Old, Jacob and Wilhelm Grimm 
 - [x] The Firm, John Grisham 
-- [ ] Life and Fate, Vasily Grossman 
-- [ ] Time and the Art of Living, Robert Grudin 
-- [ ] The Little World of Don Camillo, Giovanni Guareschi 
+-  Life and Fate, Vasily Grossman 
+-  Time and the Art of Living, Robert Grudin 
+-  The Little World of Don Camillo, Giovanni Guareschi 
 
 H, I 
 
-- [ ] Hiroshima Diary, Michihiko Hachiya 
-- [ ] I Was a Stranger, Sir John Winthrop Hackett 
-- [ ] The All of It, Jeannette Haien 
-- [ ] The Best and the Brightest, David Halberstam 
-- [ ] String Too Short to Be Saved, Donald Hall 
-- [ ] A Drinking Life, Pete Hamill 
-- [ ] The Maltese Falcon, Dashiell Hammett 
-- [ ] A Romantic Education, Patricia Hampl 
-- [ ] Hunger, Knut Hamsun 
-- [ ] A Sorrow Beyond Dreams, Peter Handke 
-- [ ] 84, Charing Cross Road, Helene Hanff 
-- [ ] Sleepless Nights, Elizabeth Hardwick 
+-  Hiroshima Diary, Michihiko Hachiya 
+-  I Was a Stranger, Sir John Winthrop Hackett 
+-  The All of It, Jeannette Haien 
+-  The Best and the Brightest, David Halberstam 
+-  String Too Short to Be Saved, Donald Hall 
+-  A Drinking Life, Pete Hamill 
+-  The Maltese Falcon, Dashiell Hammett 
+-  A Romantic Education, Patricia Hampl 
+-  Hunger, Knut Hamsun 
+-  A Sorrow Beyond Dreams, Peter Handke 
+-  84, Charing Cross Road, Helene Hanff 
+-  Sleepless Nights, Elizabeth Hardwick 
 - [x] Jude the Obscure, Thomas Hardy 
-- [ ] The Silence of the Lambs, Thomas Harris 
-- [ ] Forests, Robert Pogue Harrison 
-- [ ] Act One, Moss Hart 
-- [ ] The Essential Haiku, Robert Hass 
-- [ ] Nathaniel Hawthorne: 
+-  The Silence of the Lambs, Thomas Harris 
+-  Forests, Robert Pogue Harrison 
+-  Act One, Moss Hart 
+-  The Essential Haiku, Robert Hass 
+-  Nathaniel Hawthorne: 
 	- [x] The Scarlet Letter 
-	- [ ] Tales and Sketches
- - [ ] Adam’s Task, Vicki Hearne 
+	-  Tales and Sketches
+ -  Adam’s Task, Vicki Hearne 
 - [x] Blue Highways, William Least Heat-Moon 
-- [ ] Stranger in a Strange Land, Robert A. Heinlein 
-- [ ] Joseph Heller: 
+-  Stranger in a Strange Land, Robert A. Heinlein 
+-  Joseph Heller: 
 	- [x] Catch-22 
-	- [ ] Something Happened 
-- [ ] Ernest Hemingway: 
+	-  Something Happened 
+-  Ernest Hemingway: 
 	- [x] A Farewell to Arms 
 	- [x] The Old Man and the Sea 
-	- [ ] In Our Time 
-- [ ] Dune, Frank Herbert 
+	-  In Our Time 
+-  Dune, Frank Herbert 
 - [x] Histories, Herodotus 
-- [ ] Dispatches, Michael Herr 
-- [ ] Zen in the Art of Archery, Eugen Herrigel 
-- [ ] All Creatures Great and Small, James Herriot 
-- [ ] My Past and Thoughts, Alexander Herzen 
+-  Dispatches, Michael Herr 
+-  Zen in the Art of Archery, Eugen Herrigel 
+-  All Creatures Great and Small, James Herriot 
+-  My Past and Thoughts, Alexander Herzen 
 - [x] The Glass Bead Game, Hermann Hesse 
-- [ ] An Infamous Army, Georgette Heyer 
+-  An Infamous Army, Georgette Heyer 
 - [x] Kon-Tiki, Thor Heyerdahl 
-- [ ] The Destruction of Lord Raglan, Christopher Hibbert 
-- [ ] The Talented Mr. Ripley, Patricia Highsmith 
-- [ ] Goodbye, Mr. Chips, James Hilton 
-- [ ] A Rage in Harlem, Chester Himes 
-- [ ] The Mouse and His Child, Russell Hoban 
-- [ ] Alan Turing: The Enigma, Andrew Hodges 
-- [ ] Mr. Blandings Builds His Dream House, Eric Hodgins 
-- [ ] Gödel, Escher, Bach, Douglas R. Hofstadter 
-- [ ] The Private Memoirs and Confessions of a Justified Sinner, James Hogg 
-- [ ] One Hundred Views of Mt. Fuji, Katsushika Hokusai 
-- [ ] Holmes-Laski Letters, Oliver Wendell Holmes Jr. 
-- [ ] Dr. Johnson and Mr. Savage, Richard Holmes 
-- [ ] Footsteps, Richard Holmes 
+-  The Destruction of Lord Raglan, Christopher Hibbert 
+-  The Talented Mr. Ripley, Patricia Highsmith 
+-  Goodbye, Mr. Chips, James Hilton 
+-  A Rage in Harlem, Chester Himes 
+-  The Mouse and His Child, Russell Hoban 
+-  Alan Turing: The Enigma, Andrew Hodges 
+-  Mr. Blandings Builds His Dream House, Eric Hodgins 
+-  Gödel, Escher, Bach, Douglas R. Hofstadter 
+-  The Private Memoirs and Confessions of a Justified Sinner, James Hogg 
+-  One Hundred Views of Mt. Fuji, Katsushika Hokusai 
+-  Holmes-Laski Letters, Oliver Wendell Holmes Jr. 
+-  Dr. Johnson and Mr. Savage, Richard Holmes 
+-  Footsteps, Richard Holmes 
 - [x] Homer: 
 	- [x] The Iliad
 	- [x] The Odyssey 
 - [x] The Poetry of Gerard Manley Hopkins, Gerard Manley Hopkins 
-- [ ] The Odes of Horace, Horace 
-- [ ] Great River, Paul Horgan 
-- [ ] Ten Years in the Tub, Nick Hornby 
-- [ ] Rogue Male, Geoffrey Household 
-- [ ] We Die Alone, David Howarth 
+-  The Odes of Horace, Horace 
+-  Great River, Paul Horgan 
+-  Ten Years in the Tub, Nick Hornby 
+-  Rogue Male, Geoffrey Household 
+-  We Die Alone, David Howarth 
 - [x] World of Our Fathers, Irving Howe 
-- [ ] A High Wind in Jamaica, Richard Hughes 
-- [ ] The Fatal Shore, Robert Hughes 
-- [ ] Les Misérables, Victor Hugo 
-- [ ] The Autumn of the Middle Ages, Johan Huizinga 
-- [ ] Their Eyes Were Watching God, Zora Neale Hurston 
+-  A High Wind in Jamaica, Richard Hughes 
+-  The Fatal Shore, Robert Hughes 
+-  Les Misérables, Victor Hugo 
+-  The Autumn of the Middle Ages, Johan Huizinga 
+-  Their Eyes Were Watching God, Zora Neale Hurston 
 - [x] Brave New World, Aldous Huxley 
-- [ ] In the Vineyard of the Text, Ivan Illich 
+-  In the Vineyard of the Text, Ivan Illich 
 - [x] The World According to Garp, John Irving 
-- [ ] The Berlin Stories, Christopher Isherwood 
-- [ ] The Remains of the Day, Kazuo Ishiguro 
+-  The Berlin Stories, Christopher Isherwood 
+-  The Remains of the Day, Kazuo Ishiguro 
  
  [[1000 books checklist (4)]]
 
