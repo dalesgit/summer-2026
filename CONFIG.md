@@ -1,20 +1,23 @@
----
-_organized: true
----
-This is where you configure SilverBullet to your liking. See [[^Library/Std/Config]] for a full list of configuration options.
+#meta
+
+This page holds configuration for your SilverBullet space. See [[^Library/Std/Config]] for all options and defaults.
+
+Run ${widgets.commandButton "System: Reload"} to reload.
+
+## User configuration
+Anything you add to the block below is yours, edit freely.
 
 ```space-lua
-config.set("plugs", {
-  -- Add your plugs here (https://silverbullet.md/Plugs)
-  -- Then run the `Plugs: Update` command to update them
-})
+-- Add custom configuration here, e.g.:
+-- config.set("shortWikiLinks", false)
 ```
+
+## Managed by the Configuration Manager
+The block below is maintained by the ${widgets.commandButton("Configuration Manager", "Configuration: Open")}. Prefer editing it through the UI, although simple hand edits should survive.
 
 ```space-lua
 -- managed-by: configuration-manager
-config.set("journal.prefix", "journal/")
-command.update { name = "Open Command Palette", key = "Alt-/" }
-command.update { name = "Journal: Picker", key = "Alt-j" }
-command.update { name = "Navigate: Document Picker", key = "Alt-o" }
-command.update { name = "Navigate: Page Picker", key = "" }
+config.set("github.name", "Dale Hathaway")
+config.set("github.email", "dhath12@gmail.com")
+config.set("github.token", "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")
 ```

@@ -4,257 +4,257 @@
 
 N 
 
-- [ ] Vladimir Nabokov: 
+-  Vladimir Nabokov: 
 	- [x] Lolita 
-	- [ ] Speak, Memory
-- [ ] Reading Lolita in Tehran, Azar Nafisi 
-- [ ] A House for Mr. Biswas, V. S. Naipaul 
+	-  Speak, Memory
+-  Reading Lolita in Tehran, Azar Nafisi 
+-  A House for Mr. Biswas, V. S. Naipaul 
 - [x] A Beautiful Mind, Sylvia Nasar 
-- [ ] The Women of Brewster Place, Gloria Naylor 
-- [ ] A Short Walk in the Hindu Kush, Eric Newby 
-- [ ] The Reckoning, Charles Nicholl 
-- [ ] Merry Hall, Beverley Nichols 
-- [ ] Portrait of a Marriage, Nigel Nicolson 
+-  The Women of Brewster Place, Gloria Naylor 
+-  A Short Walk in the Hindu Kush, Eric Newby 
+-  The Reckoning, Charles Nicholl 
+-  Merry Hall, Beverley Nichols 
+-  Portrait of a Marriage, Nigel Nicolson 
 - [x] The Birth of Tragedy, Friedrich Nietzsche 
-- [ ] Ringworld, Larry Niven 
+-  Ringworld, Larry Niven 
 - [x] The 9/11 Commission Report 
-- [ ] Mutiny on the Bounty, Charles Nordhoff and James Norman Hall 
+-  Mutiny on the Bounty, Charles Nordhoff and James Norman Hall 
 - [x] Dakota, Kathleen Norris 
 
 O 
 
 
-- [ ] Dreams from My Father, Barack Obama 
-- [ ] Master and Commander, Patrick O’Brian 
-- [ ] The Little Red Chairs, Edna O’Brien 
-- [ ] At Swim-Two-Birds, Flann O’Brien 
-- [ ] Mrs. Adams in Winter, Michael O’Brien 
-- [ ] The Things They Carried, Tim O’Brien 
-- [ ] Flannery O’Connor: 
+-  Dreams from My Father, Barack Obama 
+-  Master and Commander, Patrick O’Brian 
+-  The Little Red Chairs, Edna O’Brien 
+-  At Swim-Two-Birds, Flann O’Brien 
+-  Mrs. Adams in Winter, Michael O’Brien 
+-  The Things They Carried, Tim O’Brien 
+-  Flannery O’Connor: 
 	- [x] The Complete Stories 
 	- [x] The Habit of Being 
-- [ ] Collected Stories, Frank O’Connor 
-- [ ] Are You Somebody?, Nuala O’Faolain 
-- [ ] Into the Heart of Borneo, Redmond O’Hanlon 
-- [ ] The Book of Tea, Kakuzo Okakura 
-- [ ] The Famished Road, Ben Okri 
-- [ ] Tell Me a Riddle, Tillie Olsen 
-- [ ] Long Day’s Journey into Night, Eugene O’Neill 
-- [ ] The Origins of European Thought About the Body, the Mind, the Soul, the World, Time, and Fate, R. B. Onians 
-- [ ] War in Val D’Orcia, Iris Origo
-- [ ] George Orwell: 
+- [x] Collected Stories, Frank O’Connor 
+-  Are You Somebody?, Nuala O’Faolain 
+-  Into the Heart of Borneo, Redmond O’Hanlon 
+-  The Book of Tea, Kakuzo Okakura 
+-  The Famished Road, Ben Okri 
+-  Tell Me a Riddle, Tillie Olsen 
+-  Long Day’s Journey into Night, Eugene O’Neill 
+-  The Origins of European Thought About the Body, the Mind, the Soul, the World, Time, and Fate, R. B. Onians 
+-  War in Val D’Orcia, Iris Origo
+-  George Orwell: 
 	- [x] 1984 
-	- [ ] The Collected Essays, Journalism, and Letters: 
-	- [ ] An Age Like This 
-	- [ ] My Country Right or Left 
-	- [ ] As I Please 
-	- [ ] In Front of Your Nose 
+	-  The Collected Essays, Journalism, and Letters: 
+	-  An Age Like This 
+	-  My Country Right or Left 
+	-  As I Please 
+	-  In Front of Your Nose 
 - [x] Metamorphoses, Ovid 
 
 P, Q 
 
 
-- [ ] The Village of Waiting, George Packer 
+-  The Village of Waiting, George Packer 
 - [x] The Gnostic Gospels, Elaine Pagels 
-- [ ] The Cosmic Code, Heinz R. Pagels 
-- [ ] Memoirs of a Provençal Childhood, Marcel Pagnol 
-	- [ ] My Father’s Glory 
-	- [ ] My Mother’s Castle 
-- [ ] The Portable Dorothy Parker, Dorothy Parker 
-- [ ] France and England in North America, Francis Parkman 
+-  The Cosmic Code, Heinz R. Pagels 
+-  Memoirs of a Provençal Childhood, Marcel Pagnol 
+	-  My Father’s Glory 
+	-  My Mother’s Castle 
+-  The Portable Dorothy Parker, Dorothy Parker 
+-  France and England in North America, Francis Parkman 
 - [x] Pensées, Blaise Pascal 
 - [x] Doctor Zhivago, Boris Pasternak 
-- [ ] Cry, the Beloved Country, Alan Paton 
-- [ ] Kiss the Girls, James Patterson 
-- [ ] Medieval in LA: A Fiction, Jim Paul 
-- [ ] The Gormenghast Trilogy, Mervyn Peake 
-	- [ ] Titus Groan 
-	- [ ] Gormenghast 
-	- [ ] Titus Alon 
-- [ ] Book Lust, Nancy Pearl 
-- [ ] The Diary of Samuel Pepys, Samuel Pepys 
-- [ ] Life: A User’s Manual, Georges Perec 
-- [ ] Most of the Most of S. J. Perelman, S. J. Perelman 
-- [ ] A Reader’s Delight, Noel Perrin 
-- [ ] Giving Up the Gun, Noel Perrin 
-- [ ] The Beast in the Nursery, Adam Phillips
+-  Cry, the Beloved Country, Alan Paton 
+-  Kiss the Girls, James Patterson 
+-  Medieval in LA: A Fiction, Jim Paul 
+-  The Gormenghast Trilogy, Mervyn Peake 
+	-  Titus Groan 
+	-  Gormenghast 
+	-  Titus Alon 
+-  Book Lust, Nancy Pearl 
+-  The Diary of Samuel Pepys, Samuel Pepys 
+-  Life: A User’s Manual, Georges Perec 
+-  Most of the Most of S. J. Perelman, S. J. Perelman 
+-  A Reader’s Delight, Noel Perrin 
+-  Giving Up the Gun, Noel Perrin 
+-  The Beast in the Nursery, Adam Phillips
 - [x] Zen and the Art of Motorcycle Maintenance, Robert M. Pirsig 
-- [ ] The Book of the City of Ladies, Christine de Pizan 
+-  The Book of the City of Ladies, Christine de Pizan 
 - [x] Collected Dialogues, Plato 
-- [ ] The Bogey Man, George Plimpton 
-- [ ] Letters of Pliny the Younger, Pliny the Younger 
-- [ ] Plutarch’s Lives, Plutarch 
+-  The Bogey Man, George Plimpton 
+-  Letters of Pliny the Younger, Pliny the Younger 
+-  Plutarch’s Lives, Plutarch 
 - [x] Poetry and Tales, Edgar Allan Poe 
-- [ ] The Travels of Marco Polo, Marco Polo 
-- [ ] The Collected Stories of Katherine Anne Porter, Katherine Anne Porter 
-- [ ] The World of Peter Rabbit, Beatrix Potter 
-- [ ] The Wicked Pavilion, Dawn Powell 
-- [ ] Heisenberg’s War, Thomas Powers 
-- [ ] A Glastonbury Romance, John Cowper Powys 
-- [ ] The House of Life, Mario Praz 
-- [ ] History of the Conquest of Mexico, William H. Prescott 
-- [ ] A Palpable God, Reynolds Price 
-- [ ] Clockers, Richard Price 
-- [ ] Marcel Proust: In Search of Lost Time: 
+-  The Travels of Marco Polo, Marco Polo 
+-  The Collected Stories of Katherine Anne Porter, Katherine Anne Porter 
+-  The World of Peter Rabbit, Beatrix Potter 
+-  The Wicked Pavilion, Dawn Powell 
+-  Heisenberg’s War, Thomas Powers 
+-  A Glastonbury Romance, John Cowper Powys 
+-  The House of Life, Mario Praz 
+-  History of the Conquest of Mexico, William H. Prescott 
+-  A Palpable God, Reynolds Price 
+-  Clockers, Richard Price 
+-  Marcel Proust: In Search of Lost Time: 
 	- [x] Swann’s Way 
-	- [ ] Within a Budding Grove 
-	- [ ] The Guermantes Way 
-	- [ ] Sodom and Gomorrah 
-	- [ ] The Captive 
-	- [ ] The Fugitive 
-	- [ ] Time Regained 
-- [ ] The Golden Compass, Philip Pullman 
-- [ ] Eugene Onegin, Alexander Pushkin 
-- [ ] Excellent Women, Barbara Pym 
-- [ ] Gravity’s Rainbow, Thomas Pynchon 
+	-  Within a Budding Grove 
+	-  The Guermantes Way 
+	-  Sodom and Gomorrah 
+	-  The Captive 
+	-  The Fugitive 
+	-  Time Regained 
+-  The Golden Compass, Philip Pullman 
+-  Eugene Onegin, Alexander Pushkin 
+-  Excellent Women, Barbara Pym 
+-  Gravity’s Rainbow, Thomas Pynchon 
 - [x] The Qur’an 
 
 R 
 
 
-- [ ] Old Glory, Jonathan Raban
+-  Old Glory, Jonathan Raban
 - [x] Gargantua and Pantagruel, François Rabelais 
-- [ ] Sparkle and Spin, Ann Rand and Paul Rand 
+-  Sparkle and Spin, Ann Rand and Paul Rand 
 - [x] Atlas Shrugged, Ayn Rand 
-- [ ] Citizen, Claudia Rankine 
-- [ ] Swallows and Amazons, Arthur Ransome 
-- [ ] The List of Books, Frederic Raphael and Kenneth McLeish 
-- [ ] Period Piece, Gwen Raverat 
-- [ ] The Long Walk, Slavomir Rawicz 
-- [ ] Village School, Miss Read 
-- [ ] Mumbo Jumbo, Ishmael Reed 
-- [ ] Tender at the Bone, Ruth Reichl 
+-  Citizen, Claudia Rankine 
+-  Swallows and Amazons, Arthur Ransome 
+-  The List of Books, Frederic Raphael and Kenneth McLeish 
+-  Period Piece, Gwen Raverat 
+-  The Long Walk, Slavomir Rawicz 
+-  Village School, Miss Read 
+-  Mumbo Jumbo, Ishmael Reed 
+-  Tender at the Bone, Ruth Reichl 
 - [x] All Quiet on the Western Front, Erich Maria Remarque 
-- [ ] Lenin’s Tomb, David Remnick 
-- [ ] A Judgement in Stone, Ruth Rendell 
-- [ ] Wide Sargasso Sea, Jean Rhys 
-- [ ] Interview with the Vampire, Anne Rice 
+-  Lenin’s Tomb, David Remnick 
+-  A Judgement in Stone, Ruth Rendell 
+-  Wide Sargasso Sea, Jean Rhys 
+-  Interview with the Vampire, Anne Rice 
 - [x] Selected Poetry, Rainer Maria Rilke 
-- [ ] Illuminations, Arthur Rimbaud 
-- [ ] Midnight in Sicily, Peter Robb 
-- [ ] Gilead, Marilynne Robinson 
-- [ ] Hunger of Memory, Richard Rodriguez 
-- [ ] The Tuscan Year, Elizabeth Romer 
-- [ ] The Walls Came Tumbling Down, Henriette Roosenburg 
-- [ ] Explaining Hitler, Ron Rosenbaum 
+-  Illuminations, Arthur Rimbaud 
+-  Midnight in Sicily, Peter Robb 
+-  Gilead, Marilynne Robinson 
+-  Hunger of Memory, Richard Rodriguez 
+-  The Tuscan Year, Elizabeth Romer 
+-  The Walls Came Tumbling Down, Henriette Roosenburg 
+-  Explaining Hitler, Ron Rosenbaum 
 - [x] Call It Sleep, Henry Roth 
-- [ ] Philip Roth: 
+-  Philip Roth: 
 	- [x] American Pastoral 
-	- [ ] The Ghost Writer 
-- [ ] The Medical Detectives, Berton Roueché 
-- [ ] Classic Crimes, W. N. Roughead 
+	-  The Ghost Writer 
+-  The Medical Detectives, Berton Roueché 
+-  Classic Crimes, W. N. Roughead 
 - [x] The Confessions, Jean-Jacques Rousseau 
-- [ ] Harry Potter and the Sorcerer’s Stone, J. K. Rowling 
-- [ ] The God of Small Things, Arundhati Roy 
-- [ ] Guys and Dolls, Damon Runyon
-- [ ] Midnight’s Children, Salman Rushdie 
-- [ ] The Stones of Venice, John Ruskin 
+-  Harry Potter and the Sorcerer’s Stone, J. K. Rowling 
+-  The God of Small Things, Arundhati Roy 
+-  Guys and Dolls, Damon Runyon
+-  Midnight’s Children, Salman Rushdie 
+-  The Stones of Venice, John Ruskin 
 - [x] The Longest Day, Cornelius Ryan 
-- [ ] Home, Witold Rybczynski 
+-  Home, Witold Rybczynski 
 
 S 
 
 
-- [ ] Captain Blood, Rafael Sabatini 
-- [ ] The Man Who Mistook His Wife for a Hat, Oliver Sacks 
-- [ ] All Passion Spent, Vita Sackville-West 
-- [ ] The Dragons of Eden, Carl Sagan 
-- [ ] The Sagas of Icelanders 
+-  Captain Blood, Rafael Sabatini 
+-  The Man Who Mistook His Wife for a Hat, Oliver Sacks 
+-  All Passion Spent, Vita Sackville-West 
+-  The Dragons of Eden, Carl Sagan 
+-  The Sagas of Icelanders 
 - [x] The Little Prince, Antoine de Saint-Exupéry 
-- [ ] Memoirs, Duc de Saint-Simon 
+-  Memoirs, Duc de Saint-Simon 
 - [x] The Catcher in the Rye, J. D. Salinger 
-- [ ] Light Years, James Salter 
-- [ ] Lost in Place, Mark Salzman 
+-  Light Years, James Salter 
+-  Lost in Place, Mark Salzman 
 - [x] Poems, Sappho 
 - [x] No Exit, Jean-Paul Sartre 
-- [ ] The Complete Memoirs of George Sherston, Siegfried Sassoon 
-- [ ] The Complete Persepolis, Marjane Satrapi 
-- [ ] Landscape and Memory, Simon Schama 
-- [ ] Saint-Exupéry, Stacy Schiff 
-- [ ] Forms of Devotion, Diane Schoemperlen 
+-  The Complete Memoirs of George Sherston, Siegfried Sassoon 
+-  The Complete Persepolis, Marjane Satrapi 
+-  Landscape and Memory, Simon Schama 
+-  Saint-Exupéry, Stacy Schiff 
+-  Forms of Devotion, Diane Schoemperlen 
 - [x] The Last of the Just, André Schwarz-Bart 
-- [ ] The Emigrants, W. G. Sebald 
+-  The Emigrants, W. G. Sebald 
 - [x] Where the Wild Things Are, Maurice Sendak 
-- [ ] The Golden Gate, Vikram Seth 
-- [ ] The Killer Angels, Michael Shaara 
-- [ ] William Shakespeare: 
+-  The Golden Gate, Vikram Seth 
+-  The Killer Angels, Michael Shaara 
+-  William Shakespeare: 
 	- [x] Hamlet 
 	- [x] Henry IV, Part 1 
 	- [x] Henry IV, Part 2 
-	- [ ] Henry V 
+	-  Henry V 
 	- [x] Julius Caesar
 	- [x] King Lear 
 	- [x] Macbeth 
-	- [ ] A Midsummer Night’s Dream 
+	-  A Midsummer Night’s Dream 
 	- [x] Othello 
-	- [ ] Richard II 
+	-  Richard II 
 	- [x] Romeo and Juliet 
-	- [ ] The Sonnets 
-	- [ ] The Tempest 
-- [ ] Pygmalion, George Bernard Shaw 
-- [ ] Bernard Shaw: Collected Letters, 1874–1950, George Bernard Shaw 
-- [ ] Frankenstein, Mary Shelley 
-- [ ] The Stone Diaries, Carol Shields 
-- [ ] Berlin Diary, William L. Shirer 
-- [ ] The Pillow Book of Sei Shōnagon, Sei Shōnagon 
+	-  The Sonnets 
+	-  The Tempest 
+-  Pygmalion, George Bernard Shaw 
+-  Bernard Shaw: Collected Letters, 1874–1950, George Bernard Shaw 
+-  Frankenstein, Mary Shelley 
+-  The Stone Diaries, Carol Shields 
+-  Berlin Diary, William L. Shirer 
+-  The Pillow Book of Sei Shōnagon, Sei Shōnagon 
 - [x] Bread and Wine, Ignazio Silone 
-- [ ] City, Clifford D. Simak 
-- [ ] Maigret and the Man on the Bench, Georges Simenon 
+-  City, Clifford D. Simak 
+-  Maigret and the Man on the Bench, Georges Simenon 
 - [x] The Collected Stories, Isaac Bashevis Singer 
-- [ ] The Three Golden Keys, Peter Sís 
-- [ ] The Immortal Life of Henrietta Lacks, Rebecca Skloot 
-- [ ] Sailing Alone Around the World, Joshua Slocum 
-- [ ] Artful, Ali Smith 
-- [ ] A Tree Grows in Brooklyn, Betty Smith 
-- [ ] I Capture the Castle, Dodie Smith 
-- [ ] Polar Star, Martin Cruz Smith 
-- [ ] A Simple Plan, Scott Smith 
-- [ ] Topper, Thorne Smith 
-- [ ] White Teeth, Zadie Smith 
-- [ ] The Expedition of Humphry Clinker, Tobias Smollett 
-- [ ] Longitude, Dava Sobel 
-- [ ] River of Shadows, Rebecca Solnit 
-- [ ] Aleksandr Solzhenitsyn: 
-	- [ ] One Day in the Life of Ivan Denisovich 
+-  The Three Golden Keys, Peter Sís 
+-  The Immortal Life of Henrietta Lacks, Rebecca Skloot 
+-  Sailing Alone Around the World, Joshua Slocum 
+-  Artful, Ali Smith 
+-  A Tree Grows in Brooklyn, Betty Smith 
+-  I Capture the Castle, Dodie Smith 
+-  Polar Star, Martin Cruz Smith 
+-  A Simple Plan, Scott Smith 
+-  Topper, Thorne Smith 
+-  White Teeth, Zadie Smith 
+-  The Expedition of Humphry Clinker, Tobias Smollett 
+-  Longitude, Dava Sobel 
+-  River of Shadows, Rebecca Solnit 
+-  Aleksandr Solzhenitsyn: 
+	-  One Day in the Life of Ivan Denisovich 
 	- [x] The Gulag Archipelago 1918–1956
 - [x] Sophocles: 
 	- [x] Antigone 
 	- [x] Oedipus at Colonus 
 	- [x] Oedipus the King 
-- [ ] Aké, Wole Soyinka 
-- [ ] Memento Mori, Muriel Spark 
-- [ ] The Complete Maus, Art Spiegelman 
-- [ ] Corinne, or Italy, Madame de Staël 
-- [ ] The Valleys of the Assassins, Freya Stark 
-- [ ] Japanese Inn, Oliver Statler 
-- [ ] The Man Who Loved Children, Christina Stead 
-- [ ] A Woman, a Man, and Two Kingdoms, Francis Steegmuller 
-- [ ] Angle of Repose, Wallace Stegner 
-- [ ] Abel’s Island, William Steig 
-- [ ] The Autobiography of Alice B. Toklas, Gertrude Stein 
-- [ ] John Steinbeck: 
+-  Aké, Wole Soyinka 
+-  Memento Mori, Muriel Spark 
+-  The Complete Maus, Art Spiegelman 
+-  Corinne, or Italy, Madame de Staël 
+-  The Valleys of the Assassins, Freya Stark 
+-  Japanese Inn, Oliver Statler 
+-  The Man Who Loved Children, Christina Stead 
+-  A Woman, a Man, and Two Kingdoms, Francis Steegmuller 
+-  Angle of Repose, Wallace Stegner 
+-  Abel’s Island, William Steig 
+-  The Autobiography of Alice B. Toklas, Gertrude Stein 
+-  John Steinbeck: 
 	- [x] The Grapes of Wrath 
-	- [ ] Travels with Charley 
+	-  Travels with Charley 
 - [x] After Babel, George Steiner 
 - [x] The Red and the Black, Stendhal 
-- [ ] Quicksilver, Neal Stephenson 
-- [ ] The Life and Opinions of Tristram Shandy, Gentleman, Laurence Sterne 
-- [ ] Robert Louis Stevenson: 
-	- [ ] A Child’s Garden of Verses 
+-  Quicksilver, Neal Stephenson 
+-  The Life and Opinions of Tristram Shandy, Gentleman, Laurence Sterne 
+-  Robert Louis Stevenson: 
+	-  A Child’s Garden of Verses 
 	- [x] Kidnapped 
 	- [x] The Strange Case of Dr. Jekyll and Mr. Hyde 
 	- [x] Treasure Island 
-- [ ] Letters of a Woman Homesteader, Elinore Pruitt Stewart 
-- [ ] Dracula, Bram Stoker 
-- [ ] Fer-de-Lance, Rex Stout 
-- [ ] lost boy, lost girl, Peter Straub 
-- [ ] Alice James: A Biography, Jean Strouse 
-- [ ] Morgan: American Financier, Jean Strouse 
+-  Letters of a Woman Homesteader, Elinore Pruitt Stewart 
+-  Dracula, Bram Stoker 
+-  Fer-de-Lance, Rex Stout 
+-  lost boy, lost girl, Peter Straub 
+-  Alice James: A Biography, Jean Strouse 
+-  Morgan: American Financier, Jean Strouse 
 - [x] Sophie’s Choice, William Styron
-- [ ] The Twelve Caesars, Suetonius 
-- [ ] Zeno’s Conscience, Italo Svevo 
+-  The Twelve Caesars, Suetonius 
+-  Zeno’s Conscience, Italo Svevo 
 - [x] Gulliver’s Travels, Jonathan Swift 
-- [ ] The Quest for Corvo, A. J. A. Symons 
-- [ ] Map: Collected and Last Poems, Wisława Szymborska
+-  The Quest for Corvo, A. J. A. Symons 
+-  Map: Collected and Last Poems, Wisława Szymborska
 
 [[1000 books checklist (6)]]

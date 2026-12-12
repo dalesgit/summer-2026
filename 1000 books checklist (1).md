@@ -3,155 +3,155 @@
 32 34 41 41 54 28 (230)
 
 A 
-- [ ] Desert Solitaire, Edward Abbey 
+-  Desert Solitaire, Edward Abbey 
 - [x] Flatland, Edwin A. Abbott 
 - [x] Things Fall Apart, Chinua Achebe 
-- [ ] My Dog Tulip, J. R. Ackerley 
+-  My Dog Tulip, J. R. Ackerley 
 - [x] The Hitchhiker’s Guide to the Galaxy, Douglas Adams 
-- [ ] The Education of Henry Adams, Henry Adams 
+-  The Education of Henry Adams, Henry Adams 
 - [x] Watership Down, Richard Adams 
-- [ ] Half of a Yellow Sun, Chimamanda Ngozi Adichie 
+-  Half of a Yellow Sun, Chimamanda Ngozi Adichie 
 - [x] The Oresteia, Aeschylus 
-- [ ] Let Us Now Praise Famous Men, James Agee 
+-  Let Us Now Praise Famous Men, James Agee 
 - [x] Who’s Afraid of Virginia Woolf?, Edward Albee 
 - [x] Little Women, Louisa May Alcott 
-- [ ] The Book of Three, Lloyd Alexander 
-- [ ] The Absolutely True Diary of a Part-Time Indian, Sherman Alexie 
-- [ ] Voices from Chernobyl, Svetlana Alexievich 
-- [ ] The House of the Spirits, Isabel Allende 
-- [ ] Skellig, David Almond 
-- [ ] A Coffin for Dimitrios, Eric Ambler 
-- [ ] Lucky Jim, Kingsley Amis 
+-  The Book of Three, Lloyd Alexander 
+-  The Absolutely True Diary of a Part-Time Indian, Sherman Alexie 
+-  Voices from Chernobyl, Svetlana Alexievich 
+-  The House of the Spirits, Isabel Allende 
+-  Skellig, David Almond 
+-  A Coffin for Dimitrios, Eric Ambler 
+-  Lucky Jim, Kingsley Amis 
 - [x] Fairy Tales, Hans Christian Andersen 
 - [x] I Know Why the Caged Bird Sings, Maya Angelou 
-- [ ] The Arabian Nights 
+-  The Arabian Nights 
 - [x] The Clouds, Aristophanes 
 - [x] Nicomachean Ethics, Aristotle 
-- [ ] Old Herbaceous, Reginald Arkell 
-- [ ] Study Is Hard Work, William H. Armstrong The Foundation Trilogy, Isaac Asimov 
-	- [ ] Foundation 
-	- [ ] Foundation and Empire
-	- [ ] Second Foundation 
-- [ ] Instead of a Letter, Diana Athill 
-- [ ] Cat’s Eye, Margaret Atwood 
-- [ ] Aubrey’s Brief Lives, John Aubrey 
+-  Old Herbaceous, Reginald Arkell 
+-  Study Is Hard Work, William H. Armstrong The Foundation Trilogy, Isaac Asimov 
+	-  Foundation 
+	-  Foundation and Empire
+	-  Second Foundation 
+-  Instead of a Letter, Diana Athill 
+-  Cat’s Eye, Margaret Atwood 
+-  Aubrey’s Brief Lives, John Aubrey 
 - [x] Confessions, Saint Augustine 
-- [ ] Meditations, Marcus Aurelius 
-- [ ] Jane Austen: 
-	- [ ] Emma 
-	- [ ] Mansfield Park 
-	- [ ] Northanger Abbey 
-	- [ ] Persuasion 
+-  Meditations, Marcus Aurelius 
+-  Jane Austen: 
+	-  Emma 
+	-  Mansfield Park 
+	-  Northanger Abbey 
+	-  Persuasion 
 	- [x] Pride and Prejudice 
-	- [ ] Sense and Sensibility 
+	-  Sense and Sensibility 
 B 
-- [ ] Tuck Everlasting, Natalie Babbitt 
-- [ ] The Baburnama, Zahiruddin Muhammad Babur 
-- [ ] The Poetics of Space, Gaston Bachelard 
-- [ ] The Ideological Origins of the American Revolution, Bernard Bailyn 
-- [ ] The Birthday Boys, Beryl Bainbridge 
-- [ ] The Mezzanine, Nicholson Baker 
+-  Tuck Everlasting, Natalie Babbitt 
+-  The Baburnama, Zahiruddin Muhammad Babur 
+-  The Poetics of Space, Gaston Bachelard 
+-  The Ideological Origins of the American Revolution, Bernard Bailyn 
+-  The Birthday Boys, Beryl Bainbridge 
+-  The Mezzanine, Nicholson Baker 
 - [x] Growing Up, Russell Baker 
-- [ ] Collected Essays, James Baldwin 
-- [ ] Slaves in the Family, Edward Ball 
-- [ ] The Drowned World, J. G. Ballard 
-- [ ] Honoré De Balzac: 
-	- [ ] Lost Illusions 
-	- [ ] Père Goriot 
-	- [ ] The Wild Ass’s Skin 
-- [ ] The Sweet Hereafter, Russell Banks 
-- [ ] The Journal of a Disappointed Man, W. N. P. Barbellion 
-- [ ] Laughing in the Hills, Bill Barich 
-- [ ] The Regeneration Trilogy, Pat Barker 
-	- [ ] Regeneration
-	- [ ] The Eye in the Door 
-	- [ ] The Ghost Road 
-- [ ] Flaubert’s Parrot, Julian Barnes 
-- [ ] Peter and Wendy, J. M. Barrie 
-- [ ] The Sot-Weed Factor, John Barth 
-- [ ] The Narrow Road to the Deep North, Matsuo Bashō 
-- [ ] Samuel Johnson, W. Jackson Bate 
-- [ ] The Flowers of Evil, Charles Baudelaire 
+-  Collected Essays, James Baldwin 
+-  Slaves in the Family, Edward Ball 
+-  The Drowned World, J. G. Ballard 
+-  Honoré De Balzac: 
+	-  Lost Illusions 
+	-  Père Goriot 
+	-  The Wild Ass’s Skin 
+-  The Sweet Hereafter, Russell Banks 
+-  The Journal of a Disappointed Man, W. N. P. Barbellion 
+-  Laughing in the Hills, Bill Barich 
+-  The Regeneration Trilogy, Pat Barker 
+	-  Regeneration
+	-  The Eye in the Door 
+	-  The Ghost Road 
+-  Flaubert’s Parrot, Julian Barnes 
+-  Peter and Wendy, J. M. Barrie 
+-  The Sot-Weed Factor, John Barth 
+-  The Narrow Road to the Deep North, Matsuo Bashō 
+-  Samuel Johnson, W. Jackson Bate 
+-  The Flowers of Evil, Charles Baudelaire 
 - [x] The Wonderful Wizard of Oz, L. Frank Baum 
-- [ ] The Feast of Love, Charles Baxter 
-- [ ] Vacuum Diagrams, Stephen Baxter
-- [ ] Simone De Beauvoir: 
-	- [ ] The Coming of Age 
-	- [ ] Memoirs of a Dutiful Daughter 
+-  The Feast of Love, Charles Baxter 
+-  Vacuum Diagrams, Stephen Baxter
+-  Simone De Beauvoir: 
+	-  The Coming of Age 
+	-  Memoirs of a Dutiful Daughter 
 	- [x] The Second Sex 
-- [ ] Fun Home, Alison Bechdel 
-- [ ] Love, Loss, and What I Wore, Ilene Beckerman 
-- [ ] Samuel Beckett: 
-	- [ ] Company 
-	- [ ] Molloy 
-	- [ ] Waiting for Godot 
-- [ ] The Hills is Lonely, Lillian Beckwith 
-- [ ] The Adventures of Augie March, Saul Bellow 
-- [ ] Madeline, Ludwig Bemelmans 
-- [ ] The Uncommon Reader, Alan Bennett 
-- [ ] No Picnic on Mount Kenya, Felice Benuzzi 
+-  Fun Home, Alison Bechdel 
+-  Love, Loss, and What I Wore, Ilene Beckerman 
+-  Samuel Beckett: 
+	-  Company 
+	-  Molloy 
+	-  Waiting for Godot 
+-  The Hills is Lonely, Lillian Beckwith 
+-  The Adventures of Augie March, Saul Bellow 
+-  Madeline, Ludwig Bemelmans 
+-  The Uncommon Reader, Alan Bennett 
+-  No Picnic on Mount Kenya, Felice Benuzzi 
 - [x] Beowulf 
-- [ ] Midnight in the Garden of Good and Evil, John Berendt 
-- [ ] A Fortunate Man, John Berger 
-- [ ] The Memoirs of Hector Berlioz, Hector Berlioz 
+-  Midnight in the Garden of Good and Evil, John Berendt 
+-  A Fortunate Man, John Berger 
+-  The Memoirs of Hector Berlioz, Hector Berlioz 
 - [x] The Diary of a Country Priest, Georges Bernanos 
-- [ ] All the President’s Men, Carl Bernstein and Bob Woodward 
-- [ ] The Stars My Destination, Alfred Bester 
-- [ ] The Outermost House, Henry Beston
+-  All the President’s Men, Carl Bernstein and Bob Woodward 
+-  The Stars My Destination, Alfred Bester 
+-  The Outermost House, Henry Beston
 - [x] Bhagavad Gita 
 - [x] The Bible 
 - [x] The Book of Job 
-- [ ] American Prometheus, Kai Bird and Martin J. Sherwin 
-- [ ] The Complete Poems, 1927–1979, Elizabeth Bishop 
-- [ ] Friday Night Lights, H. G. Bissinger 
-- [ ] The Emperor’s Last Island, Julia Blackburn 
+-  American Prometheus, Kai Bird and Martin J. Sherwin 
+-  The Complete Poems, 1927–1979, Elizabeth Bishop 
+-  Friday Night Lights, H. G. Bissinger 
+-  The Emperor’s Last Island, Julia Blackburn 
 - [x] Songs of Innocence and of Experience, William Blake 
-- [ ] The Wilder Shores of Love, Lesley Blanch 
-- [ ] Are You There, God? It’s Me, Margaret., Judy Blume 
-- [ ] Akenfield, Ronald Blythe 
-- [ ] The Decameron, Giovanni Boccaccio 
-- [ ] 2666, Roberto Bolaño 
+-  The Wilder Shores of Love, Lesley Blanch 
+-  Are You There, God? It’s Me, Margaret., Judy Blume 
+-  Akenfield, Ronald Blythe 
+-  The Decameron, Giovanni Boccaccio 
+-  2666, Roberto Bolaño 
 - [x] The Book of Common Prayer 
 - [x] Ficciones, Jorge Luis Borges 
-- [ ] The Life of Samuel Johnson, James Boswell 
-- [ ] The Death of the Heart, Elizabeth Bowen 
-- [ ] The Sheltering Sky, Paul Bowles 
-- [ ] The Ascent of Rum Doodle, W. E. Bowman 
+-  The Life of Samuel Johnson, James Boswell 
+-  The Death of the Heart, Elizabeth Bowen 
+-  The Sheltering Sky, Paul Bowles 
+-  The Ascent of Rum Doodle, W. E. Bowman 
 - [x] Fahrenheit 451, Ray Bradbury 
-- [ ] The Chaneysville Incident, David Bradley 
-- [ ] A Bullet in the Ballet, Caryl Brahms and S. J. Simon 
-- [ ] America in the King Years, Taylor Branch 
-	- [ ] Parting the Waters 
-	- [ ] Pillar of Fire 
-	- [ ] At Canaan’s Edge 
-- [ ] How Buildings Learn, Stewart Brand 
-- [ ] The Mediterranean and the Mediterranean World in the Age of Philip II, Fernand Braudel 
-- [ ] Navigator of the Flood, Mario Brelich 
-- [ ] The Physiology of Taste, Jean Anthelme Brillat-Savarin 
+-  The Chaneysville Incident, David Bradley 
+-  A Bullet in the Ballet, Caryl Brahms and S. J. Simon 
+-  America in the King Years, Taylor Branch 
+	-  Parting the Waters 
+	-  Pillar of Fire 
+	-  At Canaan’s Edge 
+-  How Buildings Learn, Stewart Brand 
+-  The Mediterranean and the Mediterranean World in the Age of Philip II, Fernand Braudel 
+-  Navigator of the Flood, Mario Brelich 
+-  The Physiology of Taste, Jean Anthelme Brillat-Savarin 
 - [x] Jane Eyre, Charlotte Brontë 
 - [x] Wuthering Heights, Emily Brontë 
 - [x] The Da Vinci Code, Dan Brown
 - [x] Bury My Heart at Wounded Knee, Dee Brown 
-- [ ] Margaret Wise Brown: 
+-  Margaret Wise Brown: 
 	- [x] Goodnight Moon 
-	- [ ] Little Fur Family 
-- [ ] The Major Works, Sir Thomas Browne 
+	-  Little Fur Family 
+-  The Major Works, Sir Thomas Browne 
 - [x] The Story of Babar, Jean de Brunhoff 
-- [ ] A Walk in the Woods, Bill Bryson 
-- [ ] The Thirty-Nine Steps, John Buchan 
+-  A Walk in the Woods, Bill Bryson 
+-  The Thirty-Nine Steps, John Buchan 
 - [x] The Good Earth, Pearl S. Buck 
-- [ ] Bulfinch’s Mythology, Thomas Bulfinch 
-- [ ] The Master and Margarita, Mikhail Bulgakov 
-- [ ] The Civilization of the Renaissance in Italy, Jacob Burckhardt 
+-  Bulfinch’s Mythology, Thomas Bulfinch 
+-  The Master and Margarita, Mikhail Bulgakov 
+-  The Civilization of the Renaissance in Italy, Jacob Burckhardt 
 - [x] A Clockwork Orange, Anthony Burgess 
-- [ ] Reflections on the Revolution in France, Edmund Burke 
-- [ ] Frances Hodgson Burnett: 
-	- [ ] A Little Princess 
-	- [ ] The Secret Garden 
-- [ ] The Anatomy of Melancholy, Robert Burton 
-- [ ] Independent Spirit, Hubert Butler 
-- [ ] The Way of All Flesh, Samuel Butler 
-- [ ] The Tartar Steppe, Dino Buzzati 
-- [ ] Possession, A. S. Byatt
+-  Reflections on the Revolution in France, Edmund Burke 
+-  Frances Hodgson Burnett: 
+	-  A Little Princess 
+	-  The Secret Garden 
+-  The Anatomy of Melancholy, Robert Burton 
+-  Independent Spirit, Hubert Butler 
+-  The Way of All Flesh, Samuel Butler 
+-  The Tartar Steppe, Dino Buzzati 
+-  Possession, A. S. Byatt
 
 [[1000 books checklist (2)]]
