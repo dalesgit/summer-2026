@@ -2,15 +2,16 @@
 title: How I Lost Faith in Google
 source: https://www.newyorker.com/culture/the-weekend-essay/the-voice-of-google
 author:
-  - "[[Claire Stapleton]]"
+- '[[Claire Stapleton]]'
 published: 2026-07-18
 created: 2026-07-19
 description: Claire Stapleton writes that she cracked the code for generating corpspeak with personality, then lost faith in what Google was selling, and left the company.
 tags:
-  - Google
-  - slurp/History
+- Google
+- slurp/History
 ---
-## The Voice of Google
+
+# The Voice of Google
 
 I rose at Google by amplifying the company’s lofty rhetoric of humane innovation. Then I used my marketing skills as a tool for internal dissent.
 
@@ -20,7 +21,7 @@ Illustation of a giant mechanical head smaller figure Google colors
 
 Illustration by Carolina Moscoso
 
-I started working at Google in the summer of 2007, straight out of college, as a “new-­grad associate” in the communications department. My first week, I sat with more than a hundred other “Nooglers” (new Googlers) at the company’s weekly staff meeting, T.G.I.F., wearing matching company-issued propeller caps as a kind of ritual hazing. The venue was Charlie’s Cafe, a multilevel auditorium in the heart of the “Googleplex,” the company’s sprawling campus in Mountain View, California. The event felt less like a corporate meeting than like a weekly revival—part stand­up set, part science fair, part sermon, all of it fuelled by keg beer.
+I started working at Google in the summer of 2007, straight out of college, as a “new-grad associate” in the communications department. My first week, I sat with more than a hundred other “Nooglers” (new Googlers) at the company’s weekly staff meeting, T.G.I.F., wearing matching company-issued propeller caps as a kind of ritual hazing. The venue was Charlie’s Cafe, a multilevel auditorium in the heart of the “Googleplex,” the company’s sprawling campus in Mountain View, California. The event felt less like a corporate meeting than like a weekly revival—part stand­up set, part science fair, part sermon, all of it fuelled by keg beer.
 
 Google’s founders, Larry Page and Sergey Brin, were bona-fide public figures by then, and self-­made billionaires multiple times over, but in Charlie’s they were idols. They would often ascend the stage together, practically matching in sweat-wicking athletic clothes and Crocs. Larry had a dopey perma-smile, and seemed delighted by everything, especially Sergey. Sergey was the straight man, with a faint lilt, a product of his childhood in Russia, and an acrobatic build that made him look like he might launch into a handspring at any moment. Their charisma was unconventional, contextual; you had to be there. The audience of employees lapped up every word, giggled at every dad joke. During a Q. & A. portion of the proceedings, even adversarial questions were absorbed into the Google spirit—­it all melted into laughs, love. Merriam-­Webster had added “google” to the dictionary the year before. *Fortune* had crowned it the “Best Company to Work For” in America. Profits were, as the execs loved to boast, “up and to the right,” fuelled by an online-advertising machine that minted cash beyond Wall Street’s wildest dreams. But the company’s financial success felt almost incidental. What mattered, we told ourselves, was the mission—a conviction that technology could improve the world and that we were helping to build the future. The air in Charlie’s buzzed with collective belief.
 

@@ -6,7 +6,7 @@
 
 Trump Administration
 
-- live[Updates](https://www.nytimes.com/live/2026/08/10/us/trump-news)
+- live[Updates/](https://www.nytimes.com/live/2026/08/10/us/trump-news)
     
     7m ago
     
