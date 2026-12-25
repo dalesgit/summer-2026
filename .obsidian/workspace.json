@@ -129,7 +129,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "d3ab40085aaaf1a4",
@@ -245,7 +246,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -264,11 +266,11 @@
   },
   "active": "926949615f015b56",
   "lastOpenFiles": [
+    "Index-home.md",
     "journal/2026-12-25.md",
     "Templates/daily template.md",
     "Templates/journal-template-sample.md",
     "journal/2026-11-17.md",
-    "Index-home.md",
     "Clippings/Quote of the Day by Plato, If women are expected to do the same work as men, we must teach men.....”.md",
     "Clippings/Public opinion on abortion has shifted 4 years after Dobbs decision overturned Roe v. Wade.md",
     "Clippings/Mike Wallace, Who Wrote a Radical History of New York, Dies at 83.md",

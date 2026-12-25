@@ -5,6 +5,10 @@
       "path": "preaching/christmas-1-draft-1.md"
     },
     {
+      "basename": "Index-home",
+      "path": "Index-home.md"
+    },
+    {
       "basename": "2026-12-25",
       "path": "journal/2026-12-25.md"
     },
@@ -19,10 +23,6 @@
     {
       "basename": "2026-11-17",
       "path": "journal/2026-11-17.md"
-    },
-    {
-      "basename": "Index-home",
-      "path": "Index-home.md"
     },
     {
       "basename": "Quote of the Day by Plato, If women are expected to do the same work as men, we must teach men.....”",
