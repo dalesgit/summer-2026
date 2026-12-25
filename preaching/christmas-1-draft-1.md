@@ -1,3 +1,8 @@
+## readings
+- [Isaiah 61:10-62:3](https://www.lectionarypage.net/YearABC/Christmas/Christmas1.html#Ot1)
+- [Galatians 3:23-25; 4:4-7](https://www.lectionarypage.net/YearABC/Christmas/Christmas1.html#Nt1)
+- [John 1:1-18](https://www.lectionarypage.net/YearABC/Christmas/Christmas1.html#Gsp1)
+- [Psalm 147 or 147:13-21](https://www.lectionarypage.net/YearABC/Christmas/Christmas1.html#Ps1)
 ## opening
 
 The Sunday after Christmas is normally a sparcely attended service. This year Christmas is back to back with the weekend, which probably reinforces the effect. That means all of you really intended to be here and that makes you very audience that I want to talk to.
@@ -7,27 +12,18 @@ Jesus said more than once, all you who have ears I want you to use them and list
 
 So how do we do that? That is my question for us this morning and I want to do it by way of listening to the gospel we have heard over the last several days. 
 
-The prologue of John's gospel
+The prologue of John's gospel.
 ## Texts so deeply embedded
 
 ### Sermons on John's prologue? Preaching
 
 ﻿﻿Sun, Dec 27﻿ 
-1 Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος.
-**ὁδὸς ἄνω κάτω μία καὶ ὡυτή** 
-### Outlines
-#### [https://sermons-fr-hathaway.blogspot.com/2023/12/sermon-for-christmas-morning-st-alfreds.html](https://sermons-fr-hathaway.blogspot.com/2023/12/sermon-for-christmas-morning-st-alfreds.html) 
-1. Change. Christmas and our relationship to it.
-2. Christmas itself wasn't always the way it is today or yesterday.
-3. Nativity as metaphor
-4. Incarnation and Embodiment
-5. A parable: SK humble maiden
-6. A song
-7. God Himself / Herself is embodied in Jesus.
-8. "In-carnation"
-9. The big story:
-#### [https://sermons-fr-hathaway.blogspot.com/2020/01/christmas-1-2019-monroemd.html](https://sermons-fr-hathaway.blogspot.com/2020/01/christmas-1-2019-monroemd.html)
-Possibly the one to use
+Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος.
+
+ὁδὸς ἄνω κάτω μία καὶ ὡυτή** 
+
+#### 
+Possibly the one to use cf. Christmas 2019 [^1]
 Outline
 - Introduction
 - The magic time of Christmas itself is past.
@@ -52,3 +48,6 @@ Darf niemand drin wohnen als Jesus allein.
 I am small  
 My heart is pure  
 Nobody may dwell in here but Jesus.
+
+
+[^1]: [https://sermons-fr-hathaway.blogspot.com/2020/01/christmas-1-2019-monroemd.html](https://sermons-fr-hathaway.blogspot.com/2020/01/christmas-1-2019-monroemd.html)

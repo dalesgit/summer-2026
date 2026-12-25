@@ -120,8 +120,8 @@
             "state": {
               "type": "recent-files",
               "state": {},
-              "icon": "clock",
-              "title": "Recent files"
+              "icon": "lucide-ghost",
+              "title": "recent-files"
             }
           }
         ],
@@ -237,17 +237,28 @@
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Calendar"
+              "icon": "lucide-ghost",
+              "title": "calendar"
+            }
+          },
+          {
+            "id": "19764acd0db64dc6",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "preaching/christmas-1-draft-1.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "Footnotes"
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -266,8 +277,9 @@
   },
   "active": "926949615f015b56",
   "lastOpenFiles": [
-    "Index-home.md",
     "journal/2026-12-25.md",
+    "preaching/christmas-1-draft-1.md",
+    "Index-home.md",
     "Templates/daily template.md",
     "Templates/journal-template-sample.md",
     "journal/2026-11-17.md",
@@ -291,7 +303,6 @@
     "Clippings/It’s not just the Odyssey effect poetry is booming because it’s the only language for these times of violence and chaos.md",
     "Clippings/Hannah Arendt’s American Education.md",
     "Clippings/Four types of thinker have been identified. Which one are you.md",
-    "Clippings/A Profound Question Haunting Jews Today.md",
     "export",
     "assets/Pasted image 20260203202837.jpg",
     "assets/bishops-province8-mokuleia-full-moon.jpg",
