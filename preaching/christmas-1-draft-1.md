@@ -21,16 +21,20 @@ She also taught me then -- I don't know, maybe I was 7 years old -- the song "**
 > 
 > I am small  / My heart is pure  / Nobody may dwell in here but Jesus.
 
-### Sermons on John's prologue? Preaching
+These are texts that go back to the beginning for me. 
 
-﻿﻿Sun, Dec 27﻿ 
+Although it came a little later for me, the prologue to John's gospel is a text like that. 
+
+> In the beginning was the Word, and the Word was with God, and the Word was God. He was in the beginning with God. All things came into being through him, and without him not one thing came into being. What has come into being in him was life, and the life was the light of all people. The light shines in the darkness, and the darkness did not overcome it.
+
+New versions of the Bible began to be published in my teens. I felt like I had a stake in those words. I would turn to the opening of John's gospel -- in the New English Bible, The Jerusalem Bible -- I would check on how the translation measured up to the words I knew. 
+
+It was not until later in my life that I began to appreciate that there was layer upon layer of interpretation between the original and those words that felt at the time like they were God's own.
+
 Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος.
 
-ὁδὸς ἄνω κάτω μία καὶ ὡυτή** 
 
-#### 
-Possibly the one to use cf. Christmas 2019 [^1]
-Outline
+
 - Introduction
 - The magic time of Christmas itself is past.
 - It is, then, an **in-between time**. 
