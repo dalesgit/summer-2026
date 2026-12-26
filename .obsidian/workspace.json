@@ -4,28 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "20e133b49dea4fa7",
+        "id": "072fd7a3c5089172",
         "type": "tabs",
         "children": [
           {
-            "id": "447e32c05bee5a7e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Templates/journal-template-sample.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "journal-template-sample"
-            }
-          },
-          {
-            "id": "342c208d9115f9ae",
+            "id": "bf775c68e7c99df5",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -42,12 +25,12 @@
             }
           },
           {
-            "id": "926949615f015b56",
+            "id": "eab2b5da1cc4ca5a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "preaching/christmas-1-draft-1.md",
+                "file": "denny-davis-funeral.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,11 +38,11 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "christmas-1-draft-1"
+              "title": "denny-davis-funeral"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -247,7 +230,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "preaching/christmas-1-draft-1.md"
+                "file": "denny-davis-funeral.md"
               },
               "icon": "lucide-file-signature",
               "title": "Footnotes"
@@ -275,13 +258,14 @@
       "webpage-html-export:Export as HTML": false
     }
   },
-  "active": "926949615f015b56",
+  "active": "eab2b5da1cc4ca5a",
   "lastOpenFiles": [
+    "denny-davis-funeral.md",
     "journal/2026-12-25.md",
-    "preaching/christmas-1-draft-1.md",
     "Index-home.md",
-    "Templates/daily template.md",
     "Templates/journal-template-sample.md",
+    "preaching/christmas-1-draft-1.md",
+    "Templates/daily template.md",
     "journal/2026-11-17.md",
     "Clippings/Quote of the Day by Plato, If women are expected to do the same work as men, we must teach men.....”.md",
     "Clippings/Public opinion on abortion has shifted 4 years after Dobbs decision overturned Roe v. Wade.md",
@@ -302,7 +286,6 @@
     "Clippings/‘All men are created equal’ America has lost its values. It’s time to go back to the founding text.md",
     "Clippings/It’s not just the Odyssey effect poetry is booming because it’s the only language for these times of violence and chaos.md",
     "Clippings/Hannah Arendt’s American Education.md",
-    "Clippings/Four types of thinker have been identified. Which one are you.md",
     "export",
     "assets/Pasted image 20260203202837.jpg",
     "assets/bishops-province8-mokuleia-full-moon.jpg",
