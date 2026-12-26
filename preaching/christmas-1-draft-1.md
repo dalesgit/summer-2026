@@ -13,6 +13,7 @@ Jesus said more than once, all you who have ears I want you to use them and list
 So how do we do that? That is my question for us this morning and I want to do it by way of listening to the gospel we have heard over the last several days. 
 
 The prologue of John's gospel.
+
 ## Texts so deeply embedded
 
 ### Sermons on John's prologue? Preaching
@@ -22,8 +23,7 @@ The prologue of John's gospel.
 
 ὁδὸς ἄνω κάτω μία καὶ ὡυτή** 
 
-#### 
-Possibly the one to use cf. Christmas 2019 [^1]
+#### Possibly the one to use cf. Christmas 2019 [^1]
 Outline
 - Introduction
 - The magic time of Christmas itself is past.
