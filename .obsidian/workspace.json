@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "denny-davis-funeral.md",
+                "file": "preaching/christmas-1-draft-2.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "denny-davis-funeral"
+              "title": "christmas-1-draft-2"
             }
           }
         ],
@@ -230,7 +230,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "denny-davis-funeral.md"
+                "file": "preaching/christmas-1-draft-2.md"
               },
               "icon": "lucide-file-signature",
               "title": "Footnotes"
@@ -260,9 +260,9 @@
   },
   "active": "eab2b5da1cc4ca5a",
   "lastOpenFiles": [
+    "Index-home.md",
     "denny-davis-funeral.md",
     "journal/2026-12-25.md",
-    "Index-home.md",
     "Templates/journal-template-sample.md",
     "preaching/christmas-1-draft-1.md",
     "Templates/daily template.md",
