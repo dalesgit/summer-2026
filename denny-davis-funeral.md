@@ -1,6 +1,17 @@
 Denny Davis
 Sylvan Abbey Sunday, December 27th at 2pm 
 
+---
+John 14
+
+"Don't be troubled. Trust in God. Trust also in me. 2My Father's house has room to spare. If that weren't the case, would I have told you that I'm going to prepare a place for you? 3When I go to prepare a place for you, I will return and take you to be with me so that where I am you will be too. 4You know the way to the place I'm going."
+      
+5Thomas asked, "Lord, we don't know where you are going. How can we know the way?"
+        
+6Jesus answered, "I am the way, the truth, and the life. No one comes to the Father except through me. 7If you have really known me, you will also know the Father. From now on you know him and have seen him."
+
+---
+
 Words that I continue to hear in Harry's own words:
 
 > My grandfather was a painter. He, uh, died at age eighty-eight. He illustrated Robert Frost's first two books of poetry. And he was looking at me and he said, "Harry, there's two kinds of tired. There's good tired and there's bad tired."
