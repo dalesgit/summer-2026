@@ -1,8 +1,16 @@
+---
+title: Homily on Christmas 1
+subtitle: St. Alfred's Church
+author: Dale Hathaway
+date: Dec. 27, 2026
+---
+
 ## readings
 - Isaiah 61:10-62:3 [^2]
 - Galatians 3:23-25; 4:4-7 [^3]
 - John 1:1-18  [^4]
 - Psalm 147 or 147:13-21 [^5]
+
 ## opening
 
 The Sunday after Christmas is normally a sparsely attended service. It's reflective in my eperience. Space or quiet. This year Christmas is back to back with the weekend, which probably reinforces the effect. That means all of you really intended to be here and that makes you the very audience that I want to talk to.
