@@ -39,8 +39,8 @@ It was not until later in my life that I began to appreciate that there was laye
 I was beginning to appreciate that for us to hear -- really hear -- the words of the Bible and to make them our own, we would have to appreciate and listen with new ears.
 
 - *In the beginning* -- Genesis opens with those words.
-- בְּ¦רֵא¦שִׁית בָּ¦רָא אֱ¦לֹ¦הִים
-- אֵת הַשְׁ¦שָׁ¦מַיִם וְ¦אֵת הָ¦אָ¦רֶץ׃ 
+- בְּרֵאשִׁית בָּרָא אֱלהִים
+- אֵת הַשְׁשָׁמַיִם וְאֵת הָאָרֶץ׃ 
 	- It evokes the cosmos. Fr. Larry evoked on Christmas morning the awe and wonder of God's creation. As if we were there as God spoke into existence all that is. "Elohim" the word for God there. In the Hebrew it's a plural form as if there is a memory of many gods.
 - *was the Word* -- God created with words and God said, "That's good." 
 	- Language is at the heart of our knowing and experiencing the world around us. **Logos**. In the translation it is "word", but it is so much more. We get the word "logical" but we might also that it is "wisdom." Following Fr. Larry's sermon, "logos" here might be said to include "love."
