@@ -13,7 +13,9 @@ date: Dec. 27, 2026
 
 ## opening
 
-The Sunday after Christmas is normally a sparsely attended service. It's reflective in my eperience. Space or quiet. This year Christmas is back to back with the weekend, which probably reinforces the effect. That means all of you really intended to be here and that makes you the very audience that I want to talk to.
+Is this viable? I couldn't get the built-in editor to work. But I set external to fresh and voila. It required reloading the file.
+
+The Sunday after Christmas is normally a sparsely attended service. The tone is reflective in my eperience. Spacious and quiet. This year Christmas is back to back with the weekend, which probably reinforces the effect. That means all of you really intended to be here and that makes you the very audience that I want to talk to.
 
 Jesus said more than once, "All you who have ears, I want you to use them and listen up." (Well he didn't use those exact words, being a man of 1<sup>st</sup> century Palestine. Obviously he didn't speak English -- probably Aramaic.) Somehow, at the very heart of the gospel is the message that we are here to open ourselves up to the unexpected. Open our ears to hear as if for the first time. Open our hearts to mystery. How do we do that? Go about trying to open our hearts to mystery? That's my focus this morning.
 
