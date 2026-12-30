@@ -1,5 +1,6 @@
 ---
 title: Homily for 1st Sunday of Christmas
+subtitle: St. Alfred's Church
 author: Dale Hathaway
 date: Dec. 27, 2026
 ---
@@ -13,9 +14,11 @@ date: Dec. 27, 2026
 
 ## opening
 
-The Sunday after Christmas is normally a sparsely attended service. This year Christmas is back to back with the weekend, which probably reinforces the effect. That means all of you really intended to be here and that makes you the very audience that I want to talk to.
+Is this viable? I couldn't get the built-in editor to work. But I set external to fresh and voila. It required reloading the file.
 
-Jesus said more than once, "All you who have ears, I want you to use them and listen up." (Well he didn't use those exact words, being a man of 1<sup>st</sup> century Palestine. Obviously he didn't speak English -- probably Aramaic.) Somehow, at the very heart of the gospel is the message that we are here to open ourselves up to the unexpected. Open our ears to hear as if for the first time. Open our hearts to mystery.
+The Sunday after Christmas is normally a sparsely attended service. The tone is reflective in my eperience. Spacious and quiet. This year Christmas is back to back with the weekend, which probably reinforces the effect. That means all of you really intended to be here and that makes you the very audience that I want to talk to.
+
+Jesus said more than once, "All you who have ears, I want you to use them and listen up." (Well he didn't use those exact words, being a man of 1<sup>st</sup> century Palestine. Obviously he didn't speak English -- probably Aramaic.) Somehow, at the very heart of the gospel is the message that we are here to open ourselves up to the unexpected. Open our ears to hear as if for the first time. Open our hearts to mystery. How do we do that? Go about trying to open our hearts to mystery? That's my focus this morning.
 
 ## Texts 
 
@@ -32,9 +35,9 @@ And along with that song she taught me my first German -- she was born in German
 > 
 > I am small  / My heart is pure  / Nobody may dwell in here but Jesus.
 
-These are texts that go back to the beginning for me. 
+These are texts that go back to the very beginning for me. 
 
-Although it came a little later in my growing up years, the prologue to John's gospel was a text like the earliest ones. 
+Some years later in my growing up years, the prologue to John's gospel was a text like the earliest ones. I was listening in church, trying to make sense of it all.
 
 > **In the beginning was the Word, and the Word was with God, and the Word was God. He was in the beginning with God.** All things came into being through him, and without him not one thing came into being. What has come into being in him was life, and the life was the light of all people. The light shines in the darkness, and the darkness did not overcome it.
 
