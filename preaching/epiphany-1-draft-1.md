@@ -54,4 +54,4 @@ We hear these lessons on this, the first Sunday after the day of Epiphany – th
 
 The season – what in the Catholic church is called **ordinary time** – is not just, “Oh, back to wearing Green”. It links the power we have celebrated over the past weeks, the power of incarnation together with the responsibility each of us has as followers of the *Incarnate one*. The significance of who this child of God named **Jesus** is made manifest to us who choose to follow him and proclaim it principally through **Baptism**. This season links **Incarnation** and **Manifestation**.
 
-about manifestation 
+## Love made manifest 
