@@ -61,5 +61,5 @@ The season – what in the Catholic church is called **ordinary time** – is no
 
 Love was made manifest in the beginning. God looked at the creation and said, "It is good." When I was teaching I used to ask my students for a show of hands. The Protestant view is that creation was flawed. The more ancient view is that creation was essentially good. God loved the world. 
 
-A new beginning was made at the baptism of Jesus. The responsibility for God's reputation was passed on to us. It is up to each of us, you and me. 
+A new beginning was made at the baptism of Jesus. The responsibility for God's reputation was passed on to us. It is up to each of us, you and me.  Be and do what makes you cry. 
   
