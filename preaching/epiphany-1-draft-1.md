@@ -4,6 +4,8 @@
 ## Love
 You are my beloved. A refrain. A wonderful friend here at St. Alfred's has asked, "What do we mean when we say love?" This is not just "love is like a red, red rose." Is love never having to say you're sorry? That's the way a movie put it a half century ago. 
 
+Is love something that we know when we see it? The Supreme Court a long time ago used that in its definition of pornography. Love is something that feels like we can see it when we see it. 
+
 ## Opening
 In the beginning, repeated for me. 
 
