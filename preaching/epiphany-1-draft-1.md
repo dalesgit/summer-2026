@@ -19,7 +19,7 @@ There is the often-quoted explanation that there are three kinds of love in the 
 2. philos
 3. eros
 
-In order to faithfully use those kinds of definitions, one would need to include what love is in the Hebrew. 
+In order to faithfully use those kinds of definitions, one would need to include what love is in the Hebrew. There the distinctions are different.
 
 The main Hebrew word for love is **ahavah** (*אַהֲבָה*, from the verb *ahav*, "to love"), though Biblical and Modern Hebrew also use a few other terms to capture loyalty, devotion, and tenderness: \[[1](https://firmisrael.org/learn/hebrew-word-for-love-4-biblical-and-modern-hebrew-words-to-know/), [2](https://www.chabad.org/library/article_cdo/aid/5783136/jewish/Love-Ahavah.htm), [3](https://inheritmag.com/articles/this-hebrew-word-redefines-what-love-is), [4](https://www.youtube.com/watch?v=losdQgqFGFY&t=1), [5](https://www.chaimbentorah.com/2024/07/hebrew-word-study-the-four-loves-ahav/), [6](https://www.youtube.com/shorts/yMFuQxFtevU)\]
 
