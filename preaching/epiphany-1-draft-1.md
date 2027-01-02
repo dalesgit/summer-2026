@@ -17,7 +17,7 @@ There is the often-quoted explanation that there are three kinds of love in the 
 
 1. agape: (self-sacrificial, unconditional love)
 2. phileo, philea: (warm affection, friendship, and brotherly bond)
-3. eros: Romantic or sexual desire, not particularly relevant to the New Testament
+3. eros: romantic or sexual desire, not particularly relevant to the New Testament, but important in Christian and Jewish theological debates.
 
 ### A quick nuance on usage
 
