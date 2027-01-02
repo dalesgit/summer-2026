@@ -17,7 +17,11 @@ There is the often-quoted explanation that there are three kinds of love in the 
 
 1. agape: (self-sacrificial, unconditional love)
 2. phileo, philea: (warm affection, friendship, and brotherly bond)
-3. eros: 
+3. eros:
+
+### A quick nuance on usage
+
+Popular sermons sometimes draw a rigid wall between *agape* and *phileo* (treating one as purely divine and the other as purely human), but New Testament authors often use them with overlapping context. For a deeper breakdown of how the terms overlap across Scripture, see the [C.S. Lewis Institute Theme Study: Love](https://www.cslewisinstitute.org/wp-content/uploads/Theme-Study-Love-II.pdf). \[[1](https://www.cslewisinstitute.org/wp-content/uploads/Theme-Study-Love-II.pdf), [2](https://www.gotquestions.org/types-of-love.html)\]
 
 In order to faithfully use those kinds of definitions, one would need to include what love is in the Hebrew. There the distinctions are different.
 
