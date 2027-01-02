@@ -35,6 +35,8 @@ The main Hebrew word for love is **ahavah** (*אַהֲבָה*, from the verb *ah
 
 *   **Dod / Dodi (*דּוֹד* / *דּוֹדִי*)**: "Beloved" or romantic affection in poetic/biblical Hebrew (such as *Song of Songs*); in Modern Hebrew, *dod* simply means "uncle". \[[1](https://www.chabad.org/library/article_cdo/aid/5783136/jewish/Love-Ahavah.htm), [2](https://www.youtube.com/watch?v=6-7ZLtI9A3Q), [3](https://ratiochristi.org/words-for-love-in-the-bible/), [4](https://www.youtube.com/shorts/424P__hn7eQ), [5](https://www.pursuegod.org/hebrew-word-study-love/), [6](https://firmisrael.org/learn/hebrew-word-for-love-4-biblical-and-modern-hebrew-words-to-know/), [7](https://inheritmag.com/articles/this-hebrew-word-redefines-what-love-is), [8](https://www.chaimbentorah.com/2024/07/hebrew-word-study-the-four-loves-ahav/), [9](https://www.youtube.com/shorts/yMFuQxFtevU)\]
 
+ After all of that there is clearly a difference between God's love and our love.
+
 ## Epiphany
 
 is not about wise men coming to see the baby Jesus. ### 1st Sunday after Epiphany
