@@ -21,6 +21,16 @@ There is the often-quoted explanation that there are three kinds of love in the 
 
 In order to faithfully use those kinds of definitions, one would need to include what love is in the Hebrew. 
 
+The main Hebrew word for love is **ahavah** (*אַהֲבָה*, from the verb *ahav*, "to love"), though Biblical and Modern Hebrew also use a few other terms to capture loyalty, devotion, and tenderness: \[[1](https://firmisrael.org/learn/hebrew-word-for-love-4-biblical-and-modern-hebrew-words-to-know/), [2](https://www.chabad.org/library/article_cdo/aid/5783136/jewish/Love-Ahavah.htm), [3](https://inheritmag.com/articles/this-hebrew-word-redefines-what-love-is), [4](https://www.youtube.com/watch?v=losdQgqFGFY&t=1), [5](https://www.chaimbentorah.com/2024/07/hebrew-word-study-the-four-loves-ahav/), [6](https://www.youtube.com/shorts/yMFuQxFtevU)\]
+
+*   **Ahavah (*אַהֲבָה*)**: The all-purpose word for love—used in everyday speech and Scripture for romance, friendship, family, devotion to God, or even liking food. In Jewish tradition, it’s often framed around active giving and presence rather than just a feeling.
+
+*   **Hesed (*חֶסֶד*)**: Loyal, covenantal love—unfailing kindness, generosity, and faithfulness shown through deeds.
+
+*   **Rachamim (*רַחֲמִים*)**: Deep, protective compassion and mercy, closely tied to the bond between parent and child.
+
+*   **Dod / Dodi (*דּוֹד* / *דּוֹדִי*)**: "Beloved" or romantic affection in poetic/biblical Hebrew (such as *Song of Songs*); in Modern Hebrew, *dod* simply means "uncle". \[[1](https://www.chabad.org/library/article_cdo/aid/5783136/jewish/Love-Ahavah.htm), [2](https://www.youtube.com/watch?v=6-7ZLtI9A3Q), [3](https://ratiochristi.org/words-for-love-in-the-bible/), [4](https://www.youtube.com/shorts/424P__hn7eQ), [5](https://www.pursuegod.org/hebrew-word-study-love/), [6](https://firmisrael.org/learn/hebrew-word-for-love-4-biblical-and-modern-hebrew-words-to-know/), [7](https://inheritmag.com/articles/this-hebrew-word-redefines-what-love-is), [8](https://www.chaimbentorah.com/2024/07/hebrew-word-study-the-four-loves-ahav/), [9](https://www.youtube.com/shorts/yMFuQxFtevU)\]
+
 ## Epiphany
 
 is not about wise men coming to see the baby Jesus. ### 1st Sunday after Epiphany
