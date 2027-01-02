@@ -37,7 +37,7 @@ The main Hebrew word for love is **ahavah** (*אַהֲבָה*, from the verb *ah
 
  After all of that there is clearly a difference between God's love and our love. With the baptism of Jesus we are drawn to pay attention to God's love made manifest in Jesus. If we have anything to do with Jesus, then we are called to make love manifest. 
 
- “Love” is a powerful word but a  word with many different meanings. 
+ “Love” is a powerful word but a  word with many different meanings. Perhaps it's not about finding the right words or definitions, 
 
 ## Epiphany
 
