@@ -59,4 +59,7 @@ The season – what in the Catholic church is called **ordinary time** – is no
 
 ## Love made manifest 
 
-  Love was made manifest in the beginning. God looked at the creation and said, "It is good." When I was teaching I used to ask my students for a show of hands. 
+Love was made manifest in the beginning. God looked at the creation and said, "It is good." When I was teaching I used to ask my students for a show of hands. The Protestant view is that creation was flawed. The more ancient view is that creation was essentially good. God loved the world. 
+
+
+  
