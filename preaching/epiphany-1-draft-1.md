@@ -59,4 +59,4 @@ The season – what in the Catholic church is called **ordinary time** – is no
 
 ## Love made manifest 
 
-  Love was made manifest in the beginning. God looked at the creation and said, "It is good." 
+  Love was made manifest in the beginning. God looked at the creation and said, "It is good." When I was teaching I used to ask my students for a show of hands. 
