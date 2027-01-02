@@ -1,3 +1,5 @@
+[[preaching/epiphany-1-past]]
+
 ## past sermons
 
 1. https://sermons-fr-hathaway.blogspot.com/2022/01/epiphany-2-st-pauls-monroe.html
