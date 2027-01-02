@@ -19,7 +19,7 @@ There is the often-quoted explanation that there are three kinds of love in the 
 2. philos
 3. eros
 
-
+In order to faithfully use those kinds of definitions, one would need to include what love is in the Hebrew. 
 
 ## Epiphany
 
