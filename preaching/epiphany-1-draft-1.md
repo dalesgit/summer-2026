@@ -15,9 +15,9 @@ There is love and there is being loved.
 
 There is the often-quoted explanation that there are three kinds of love in the New Testament. 
 
-1. agape
-2. philos
-3. eros
+1. agape: (self-sacrificial, unconditional love)
+2. phileo, philea: (warm affection, friendship, and brotherly bond)
+3. eros: 
 
 In order to faithfully use those kinds of definitions, one would need to include what love is in the Hebrew. There the distinctions are different.
 
