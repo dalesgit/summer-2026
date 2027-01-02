@@ -14,7 +14,7 @@ Is love something that we know when we see it? The Supreme Court a long time ago
 
 Love is something that makes me cry when I see it. 
 
-There is love and there is being loved. 
+There is love and there is being loved. Love was made manifest for me when my firstborn child emerged. That made me cry. Being loved was made manifest to me when I experienced a gift from an unknown source. It was cash in an envelope with no return address. 
 
 There is the often-quoted explanation that there are three kinds of love in the New Testament. 
 
