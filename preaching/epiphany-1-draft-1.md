@@ -59,3 +59,4 @@ The season – what in the Catholic church is called **ordinary time** – is no
 
 ## Love made manifest 
 
+ 
